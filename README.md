@@ -38,6 +38,10 @@ This will compile your project and store the build artifacts in the `dist/` dire
 
 ## Running unit tests
 
+Live Deploy server:
+
+https://friendly-mooncake-d23376.netlify.app/dashboard
+
 To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
 
 ```bash
