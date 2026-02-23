@@ -1,0 +1,40 @@
+.layout {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 220px;
+  background: #111827;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar a {
+  display: block;
+  color: #9ca3af;
+  padding: 10px;
+  text-decoration: none;
+}
+
+.sidebar a.active {
+  background: #2563eb;
+  color: white;
+}
+
+.main {
+  flex: 1;
+}
+
+.navbar {
+  height: 60px;
+  background: #f3f4f6;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.content {
+  padding: 20px;
+}

@@ -1,0 +1,31 @@
+<div class="layout">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2 class="logo">Enterprise</h2>
+
+    <nav>
+      <a routerLink="/dashboard">Dashboard</a>
+      <a routerLink="/users">Users</a>
+      <a href="#">Reports</a>
+      <a href="#">Settings</a>
+    </nav>
+  </aside>
+
+  <!-- Main content -->
+  <div class="main">
+
+    <!-- Topbar -->
+    <header class="topbar">
+      <h3>Enterprise Dashboard</h3>
+      <div class="profile">Welcome, Ankita</div>
+    </header>
+
+    <!-- Page content -->
+    <section class="content">
+      <router-outlet></router-outlet>
+    </section>
+
+  </div>
+
+</div>

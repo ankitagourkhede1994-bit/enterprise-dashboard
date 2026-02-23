@@ -1,0 +1,40 @@
+<h1>Users</h1>
+
+<input
+  type="text"
+  placeholder="Search users..."
+  [(ngModel)]="searchTerm"
+  (input)="search()"
+/>
+
+<div *ngIf="loading">
+  Loading users...
+</div>
+
+<table *ngIf="!loading">
+
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Phone</th>
+      <th>Website</th>
+    </tr>
+  </thead>
+
+  <tbody>
+
+    <tr *ngFor="let user of filteredUsers">
+
+      <td>{{user.id}}</td>
+      <td>{{user.name}}</td>
+      <td>{{user.email}}</td>
+      <td>{{user.phone}}</td>
+      <td>{{user.website}}</td>
+
+    </tr>
+
+  </tbody>
+
+</table>
